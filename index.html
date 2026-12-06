@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>풀내음 · 옥천향수김치 &amp; 식자재 직배송</title>
+<meta name="description" content="옥천향수김치·수입김치·신선 야채·반건조 알가자미·박대·업소용 공산품. 대전 식자재 직배송 및 전국 택배 전문 풀내음입니다.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="풀내음 · 옥천향수김치 &amp; 식자재 직배송">
+<meta property="og:description" content="김치·야채·제철 수산·업소용 식자재 직거래 주문 및 계좌 안내 (010-3417-1673)">
+<meta property="og:url" content="https://jbag33233.github.io/">
+<style>
+  :root {
+    --bg: #F6F4EE;
+    --surface: #FFFFFF;
+    --surface-soft: #EFECE3;
+    --ink: #17231C;
+    --ink-muted: #56635A;
+    --forest: #143B2B;
+    --leaf: #48A829;
+    --leaf-soft: #E7F4E1;
+    --border: #DFDBD0;
+    --shadow: 0 6px 24px rgba(20, 59, 43, 0.08);
+    --radius: 16px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #101713;
+      --surface: #18231D;
+      --surface-soft: #202E26;
+      --ink: #EEF2ED;
+      --ink-muted: #A3B2A7;
+      --forest: #1D523C;
+      --leaf: #62C841;
+      --leaf-soft: #1D3423;
+      --border: #2A3B31;
+      --shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.55;
+    overflow-x: hidden;
+  }
+
+  .wrap {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 16px 16px 48px;
+  }
+
+  .hero {
+    background: linear-gradient(135deg, var(--forest) 0%, #1F573F 65%, #2D6F4B 100%);
+    color: #FFFFFF;
+    border-radius: 22px;
+    padding: 28px 22px 24px;
+    box-shadow: var(--shadow);
+  }
+
+  .hero-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  .share-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(255, 255, 255, 0.18);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .hero h1 {
+    font-size: clamp(30px, 6vw, 42px);
+    font-weight: 800;
+    margin: 14px 0 8px;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+
+  .hero p {
+    margin: 0;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.92);
+    max-width: 580px;
+  }
+
+  .hero-points {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+  }
+
+  .hero-point {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 6px 11px;
+    font-size: 13px;
+    font-weight: 500;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 12px 18px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.12s ease;
+  }
+
+  .btn:active {
+    transform: scale(0.98);
+  }
+
+  .btn-primary {
+    background: #5BD136;
+    color: #0D261A;
+  }
+
+  .btn-ghost {
+    background: rgba(255, 255, 255, 0.16);
+    color: #FFFFFF;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+
+  .btn-dark {
+    background: var(--forest);
+    color: #FFFFFF;
+  }
+
+  .btn-soft {
+    background: var(--leaf-soft);
+    color: var(--ink);
+    border: 1px solid var(--border);
+  }
+
+  .section {
+    margin-top: 28px;
+  }
+
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+    flex-wrap: wrap;
+  }
+
+  .section-title {
+    font-size: 21px;
+    font-weight: 800;
+    margin: 0;
+  }
+
+  .section-sub {
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  @media (min-width: 640px) {
+    .grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+  }
+
+  .card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .card-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .cat-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: var(--leaf-soft);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+  }
+
+  .card h3 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  .card-tag {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--leaf);
+    background: var(--leaf-soft);
+    padding: 3px 9px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  .card-desc {
+    margin: 0;
+    font-size: 14px;
+    color: var(--ink-muted);
+  }
+
+  .chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .chip {
+    font-size: 12px;
+    background: var(--surface-soft);
+    color: var(--ink);
+    padding: 4px 9px;
+    border-radius: 8px;
+  }
+
+  .card-btn {
+    margin-top: auto;
+    padding-top: 6px;
+  }
+
+  .card-btn .btn {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 14px;
+  }
+
+  .split {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  @media (min-width: 720px) {
+    .split {
+      grid-template-columns: 1.05fr 0.95fr;
+    }
+  }
+
+  .bank-box {
+    background: var(--surface);
+    border: 2px solid var(--forest);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: var(--shadow);
+  }
+
+  .bank-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--leaf);
+    letter-spacing: 0.04em;
+  }
+
+  .bank-name {
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 4px;
+  }
+
+  .bank-num {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 0.02em;
+    margin: 8px 0 4px;
+    color: var(--ink);
+  }
+
+  .bank-holder {
+    font-size: 14px;
+    color: var(--ink-muted);
+    margin-bottom: 14px;
+  }
+
+  .copy-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .copy-status {
+    font-size: 13px;
+    color: var(--leaf);
+    font-weight: 600;
+    margin-top: 8px;
+    min-height: 20px;
+  }
+
+  .order-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    box-shadow: var(--shadow);
+  }
+
+  .order-box label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin: 10px 0 5px;
+    color: var(--ink-muted);
+  }
+
+  .order-box select,
+  .order-box input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 14px;
+  }
+
+  .order-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .info-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+  }
+
+  @media (min-width: 640px) {
+    .info-list {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  .info-item strong {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 3px;
+  }
+
+  .info-item span {
+    font-size: 13px;
+    color: var(--ink-muted);
+  }
+
+  .footer {
+    margin-top: 26px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--ink-muted);
+    line-height: 1.7;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <div class="hero-top">
+      <div class="hero-badge">🌿 대전 식자재 직배송 · 전국 택배</div>
+      <button type="button" class="share-pill" onclick="shareSite()">🔗 주변에 공유하기</button>
+    </div>
+    <h1>풀내음</h1>
+    <p>옥천향수김치부터 신선 야채·제철 수산·업소용 공산품까지.<br>식당·단체 납품과 가정용 직거래를 중간 마진 없이 바로 연결해 드립니다.</p>
+    <div class="hero-points">
+      <div class="hero-point">🥬 옥천향수김치 직공급</div>
+      <div class="hero-point">🚚 대전권 식당 직배송</div>
+      <div class="hero-point">📦 전국 신선 택배</div>
+      <div class="hero-point">🧾 세금계산서 발행</div>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="tel:01034171673">📞 전화 바로 문의 (010-3417-1673)</a>
+      <a class="btn btn-ghost" href="#order-section">💳 계좌 · 문자 주문</a>
+    </div>
+    <div id="share-status" class="copy-status" style="color:#C8F5B8;margin-top:8px;"></div>
+  </header>
+
+  <section class="section">
+    <div class="section-head">
+      <h2 class="section-title">취급 품목 안내</h2>
+      <span class="section-sub">원하시는 분야를 누르면 아래 문자 주문 양식에 바로 채워집니다</span>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="card-top">
+          <div class="card-title-wrap">
+            <div class="cat-icon">🥬</div>
+            <div><h3>옥천향수김치</h3></div>
+          </div>
+          <span class="card-tag">주력 상품</span>
+        </div>
+        <p class="card-desc">깊고 시원한 옥천향수김치와 가성비 좋은 업소용 수입김치까지. 식당 대용량 납품부터 가정용 소포장 택배까지 가능합니다.</p>
+        <div class="chip-row">
+          <span class="chip">포기김치 5kg·10kg·20kg</span>
+          <span class="chip">총각김치</span>
+          <span class="chip">수입김치</span>
+          <span class="chip">식당 대용량</span>
+        </div>
+        <div class="card-btn">
+          <button type="button" class="btn btn-soft" onclick="selectCategory('옥천향수김치')">이 품목으로 주문·견적 문의하기</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="card-title-wrap">
+            <div class="cat-icon">🥕</div>
+            <div><h3>신선 야채 · 농산물</h3></div>
+          </div>
+          <span class="card-tag">산지 직송</span>
+        </div>
+        <p class="card-desc">매일 들어오는 신선한 제철 채소와 국내산 농산물. 시세에 맞춘 합리적인 단가로 맞춤 공급해 드립니다.</p>
+        <div class="chip-row">
+          <span class="chip">양파·감자·고구마</span>
+          <span class="chip">대파·배추·무·봄동</span>
+          <span class="chip">당근·생강·마늘</span>
+          <span class="chip">제철 과일</span>
+        </div>
+        <div class="card-btn">
+          <button type="button" class="btn btn-soft" onclick="selectCategory('야채·농산물')">이 품목으로 주문·견적 문의하기</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="card-title-wrap">
+            <div class="cat-icon">🐟</div>
+            <div><h3>제철 수산물</h3></div>
+          </div>
+          <span class="card-tag">신선 포장</span>
+        </div>
+        <p class="card-desc">산지 직송 반건조 알가자미·반건조 박대를 비롯해, 원하시는 제철 수산물은 별도 문의로 맞춤 공급해 드립니다.</p>
+        <div class="chip-row">
+          <span class="chip">반건조 알가자미</span>
+          <span class="chip">반건조 박대</span>
+          <span class="chip">이외 기타 문의</span>
+        </div>
+        <div class="card-btn">
+          <button type="button" class="btn btn-soft" onclick="selectCategory('제철 수산물')">이 품목으로 주문·견적 문의하기</button>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="card-title-wrap">
+            <div class="cat-icon">📦</div>
+            <div><h3>업소용 공산품 · 식자재</h3></div>
+          </div>
+          <span class="card-tag">일괄 납품</span>
+        </div>
+        <p class="card-desc">식당 운영에 필요한 각종 양념, 건어물, 반찬, 주방·매장 공산품까지 원하시는 구성으로 한 번에 챙겨 드립니다.</p>
+        <div class="chip-row">
+          <span class="chip">업소용 양념·소스</span>
+          <span class="chip">건어물·김</span>
+          <span class="chip">반찬·전골류</span>
+          <span class="chip">정기 거래처 납품</span>
+        </div>
+        <div class="card-btn">
+          <button type="button" class="btn btn-soft" onclick="selectCategory('공산품·업소용 식자재')">이 품목으로 주문·견적 문의하기</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="order-section">
+    <div class="section-head">
+      <h2 class="section-title">주문 및 입금 안내</h2>
+      <span class="section-sub">수수료 없이 바로 직거래로 편하게 주문하세요</span>
+    </div>
+    <div class="split">
+      <div class="bank-box">
+        <div class="bank-label">무통장 입금 계좌</div>
+        <div class="bank-name">카카오뱅크</div>
+        <div class="bank-num">3333-07-2731479</div>
+        <div class="bank-holder">예금주 : <strong>박정인(풀내음)</strong></div>
+        <div class="copy-row">
+          <button type="button" class="btn btn-dark" onclick="copyAccount()">📋 계좌번호 복사</button>
+          <a class="btn btn-soft" href="tel:01034171673">📞 전화 상담</a>
+        </div>
+        <div class="copy-status" id="copy-status"></div>
+        <p class="card-desc" style="margin-top:8px;">입금 후 성함·품목·받으실 주소를 문자(010-3417-1673)로 보내 주시면 확인 즉시 출고 일정을 안내해 드립니다.</p>
+      </div>
+
+      <div class="order-box">
+        <strong style="font-size:16px;">💬 간편 문자 주문서</strong>
+        <label for="cat-select">문의 분야</label>
+        <select id="cat-select" onchange="updateSmsLink()">
+          <option value="옥천향수김치">옥천향수김치</option>
+          <option value="야채·농산물">야채·농산물</option>
+          <option value="제철 수산물">제철 수산물</option>
+          <option value="공산품·업소용 식자재">공산품·업소용 식자재</option>
+          <option value="식당 정기 납품 견적">식당 정기 납품 견적</option>
+        </select>
+
+        <label for="item-input">원하시는 품목 · 수량</label>
+        <input id="item-input" type="text" placeholder="예) 포기김치 10kg 2박스, 알가자미 2미" oninput="updateSmsLink()">
+
+        <label for="addr-input">받으실 지역 또는 주소</label>
+        <input id="addr-input" type="text" placeholder="예) 대전 서구 / 식당명 또는 주소" oninput="updateSmsLink()">
+
+        <div class="order-actions">
+          <a id="sms-btn" class="btn btn-primary" href="sms:01034171673">✉️ 문자 보내기</a>
+          <button type="button" class="btn btn-soft" onclick="copyOrderText()">📝 문구 복사</button>
+        </div>
+        <div class="copy-status" id="order-status"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="info-list">
+      <div class="info-item">
+        <strong>🚚 대전 직배송 · 전국 택배</strong>
+        <span>대전 식당·거래처 직배송 및 전국 안전 신선 택배 발송</span>
+      </div>
+      <div class="info-item">
+        <strong>🧾 세금계산서 · 거래명세표</strong>
+        <span>사업자 거래처 전자세금계산서 발행 가능</span>
+      </div>
+      <div class="info-item">
+        <strong>📍 풀내음 오정동 사무실</strong>
+        <span>대전 대덕구 오정동 83-1 · 문의 010-3417-1673</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    상호명 : 풀내음 · 대표 : 박정인 · 문의전화 : 010-3417-1673<br>
+    대전광역시 대덕구 오정동 83-1 (식자재 유통 · 옥천향수김치)
+  </footer>
+</div>
+
+<script>
+  function buildOrderMessage() {
+    var cat = document.getElementById("cat-select").value;
+    var item = document.getElementById("item-input").value.trim() || "(품목/수량 입력)";
+    var addr = document.getElementById("addr-input").value.trim() || "(주소 입력)";
+    return "[풀내음 주문·견적 문의]\n- 분야: " + cat + "\n- 품목/수량: " + item + "\n- 지역/주소: " + addr;
+  }
+
+  function updateSmsLink() {
+    var body = encodeURIComponent(buildOrderMessage());
+    document.getElementById("sms-btn").href = "sms:01034171673?body=" + body;
+  }
+
+  function selectCategory(cat) {
+    document.getElementById("cat-select").value = cat;
+    updateSmsLink();
+    var target = document.getElementById("order-section");
+    if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+    setTimeout(function() {
+      var input = document.getElementById("item-input");
+      if (input) input.focus();
+    }, 350);
+  }
+
+  function copyText(text, statusId, msg) {
+    var el = document.getElementById(statusId);
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function() {
+        el.textContent = msg;
+      }).catch(function() {
+        fallbackCopy(text);
+        el.textContent = msg;
+      });
+    } else {
+      fallbackCopy(text);
+      el.textContent = msg;
+    }
+  }
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+  }
+
+  function copyAccount() {
+    copyText("3333-07-2731479", "copy-status", "계좌번호(3333-07-2731479)가 복사되었어요!");
+  }
+
+  function copyOrderText() {
+    copyText(buildOrderMessage(), "order-status", "주문 문구가 복사되었어요! 카톡이나 문자에 붙여넣기 하세요.");
+  }
+
+  function shareSite() {
+    var url = "https://jbag33233.github.io/";
+    if (navigator.share) {
+      navigator.share({
+        title: "풀내음 · 옥천향수김치 & 식자재 직배송",
+        text: "김치·야채·제철 수산·업소용 식자재 직거래 안내",
+        url: url
+      }).catch(function() {});
+    } else {
+      copyText(url, "share-status", "홈페이지 주소(https://jbag33233.github.io/)가 복사되었어요!");
+    }
+  }
+
+  updateSmsLink();
+</script>
+</body>
+</html>
