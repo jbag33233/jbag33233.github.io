@@ -472,7 +472,7 @@
       <div class="hero-point">🧾 세금계산서 발행</div>
     </div>
     <div class="hero-actions">
-      <a class="btn btn-primary" href="https://qr.kakao.com/talk/yG3C71fsUDY6iebT12apuGgd7Hk-" target="_blank" rel="noopener">💬 카톡 발주방 문의</a>
+      <a class="btn btn-primary" href="https://qr.kakao.com/talk/yG3C71fsUDY6iebT12apuGgd7Hk-" target="_blank" rel="noopener">💬 카톡 발주방 문의 및 발주</a>
       <a class="btn btn-ghost" href="tel:01034171673">📞 전화 바로 문의 (010-3417-1673)</a>
       <a class="btn btn-ghost" href="#order-section">💳 계좌 · 문자 주문</a>
     </div>
@@ -501,7 +501,7 @@
           <span class="chip">식당 대용량</span>
         </div>
         <div class="card-btn">
-          <button type="button" class="btn btn-soft" onclick="selectCategory('옥천향수김치')">이 품목으로 주문·견적 문의하기</button>
+          <button type="button" class="btn btn-soft" onclick="selectCategory('옥천김치·야채·농수산물·공산품 등 기타 식자재')">이 품목으로 주문·견적 문의하기</button>
         </div>
       </article>
 
@@ -521,7 +521,7 @@
           <span class="chip">제철 과일</span>
         </div>
         <div class="card-btn">
-          <button type="button" class="btn btn-soft" onclick="selectCategory('야채·농산물')">이 품목으로 주문·견적 문의하기</button>
+          <button type="button" class="btn btn-soft" onclick="selectCategory('옥천김치·야채·농수산물·공산품 등 기타 식자재')">이 품목으로 주문·견적 문의하기</button>
         </div>
       </article>
 
@@ -540,7 +540,7 @@
           <span class="chip">이외 기타 문의</span>
         </div>
         <div class="card-btn">
-          <button type="button" class="btn btn-soft" onclick="selectCategory('제철 수산물')">이 품목으로 주문·견적 문의하기</button>
+          <button type="button" class="btn btn-soft" onclick="selectCategory('옥천김치·야채·농수산물·공산품 등 기타 식자재')">이 품목으로 주문·견적 문의하기</button>
         </div>
       </article>
 
@@ -560,7 +560,7 @@
           <span class="chip">정기 거래처 납품</span>
         </div>
         <div class="card-btn">
-          <button type="button" class="btn btn-soft" onclick="selectCategory('공산품·업소용 식자재')">이 품목으로 주문·견적 문의하기</button>
+          <button type="button" class="btn btn-soft" onclick="selectCategory('옥천김치·야채·농수산물·공산품 등 기타 식자재')">이 품목으로 주문·견적 문의하기</button>
         </div>
       </article>
     </div>
@@ -578,23 +578,20 @@
         <div class="bank-num">3333-07-2731479</div>
         <div class="bank-holder">예금주 : <strong>박정인(풀내음)</strong></div>
         <div class="copy-row">
-          <a class="btn btn-primary" href="https://qr.kakao.com/talk/yG3C71fsUDY6iebT12apuGgd7Hk-" target="_blank" rel="noopener">💬 카톡 발주방 문의</a>
+          <a class="btn btn-primary" href="https://qr.kakao.com/talk/yG3C71fsUDY6iebT12apuGgd7Hk-" target="_blank" rel="noopener">💬 카톡 발주방 문의 및 발주</a>
           <button type="button" class="btn btn-dark" onclick="copyAccount()">📋 계좌번호 복사</button>
           <a class="btn btn-soft" href="tel:01034171673">📞 전화 상담</a>
         </div>
         <div class="copy-status" id="copy-status"></div>
-        <p class="card-desc" style="margin-top:8px;">입금 후 성함·품목·받으실 주소를 문자(010-3417-1673)로 보내 주시면 확인 즉시 출고 일정을 안내해 드립니다.</p>
+        <p class="card-desc" style="margin-top:8px;">위 카톡 발주방을 클릭하신 뒤 발주 내용을 적어 주세요. 입금 후 성함·품목·받으실 주소를 함께 남겨 주시면 확인 즉시 출고 일정을 안내해 드리며, 기타 문의사항은 편하게 연락 주세요.</p>
       </div>
 
       <div class="order-box">
-        <strong style="font-size:16px;">💬 간편 문자 주문서</strong>
+        <strong style="font-size:16px;">💬 문자로 주문 시 아래로 발주</strong>
         <label for="cat-select">문의 분야</label>
         <select id="cat-select" onchange="updateSmsLink()">
-          <option value="옥천향수김치">옥천향수김치</option>
-          <option value="야채·농산물">야채·농산물</option>
-          <option value="제철 수산물">제철 수산물</option>
-          <option value="공산품·업소용 식자재">공산품·업소용 식자재</option>
-          <option value="식당 정기 납품 견적">식당 정기 납품 견적</option>
+          <option value="옥천김치·야채·농수산물·공산품 등 기타 식자재">옥천김치 · 야채 · 농수산물 · 공산품 등 기타 식자재</option>
+          <option value="식당 정기 납품 문의">식당 정기 납품 문의</option>
         </select>
 
         <label for="item-input">원하시는 품목 · 수량</label>
