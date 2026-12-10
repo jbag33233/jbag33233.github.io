@@ -116,6 +116,8 @@
     font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
     line-height: 1.62;
     letter-spacing: -0.01em;
+    word-break: keep-all;
+    overflow-wrap: break-word;
     -webkit-font-smoothing: antialiased;
     overflow-x: hidden;
   }
@@ -975,8 +977,7 @@
     .share-row { justify-content: center; }
     .hero-visual { order: -1; }
     .plate { width: min(330px, 72vw); }
-    .float-card.fc-a { left: 0; bottom: 10px; }
-    .float-card.fc-b { right: 0; top: 6px; }
+    .float-card { display: none; }
 
     .stats { margin-top: -26px; }
     .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
